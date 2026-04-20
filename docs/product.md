@@ -82,13 +82,15 @@ The extension popup is a compact control center for the reading workflow.
 The popup should be optimized for a small browser extension surface and feel calm, compact, and efficient.
 
 ### 3. Web App
-The web app is the fuller product surface for management and review.
+The web app is the fuller product surface for management and review. It also works as a standalone product — users can create and manage cards directly without the extension.
 
 ## It should provide a clean place to:
 - view saved vocabulary
+- create new cards manually (front/back with optional metadata)
 - manage decks
-- edit saved cards
-- review vocabulary over time
+- edit and archive saved cards
+- review vocabulary over time using FSRS scheduling
+- view lightweight study stats including streak
 - access account and settings
 
 The web app should feel consistent with the extension and inline bubble, while allowing more depth and flexibility.
@@ -142,12 +144,16 @@ The initial version of Memora should focus on the smallest useful end-to-end pro
 - quick delete for recent saves
 - undo after deletion
 - link to open the full web app
-- basic web app for viewing and managing saved vocabulary
-- deck support
+- web app for viewing and managing saved vocabulary
+- manual card creation in the web app (front/back with optional metadata)
+- deck management (create, edit, delete)
+- card archiving (remove from review rotation without deleting)
+- review flow using FSRS (Free Spaced Repetition Scheduler) with grading
+- lightweight study stats including streak tracking
 - settings needed for the extension workflow
 
 ### MVP goal
-A user should be able to install Memora, sign in, highlight a word while reading, save it in seconds, and later find and manage that word in the web app.
+A user should be able to install Memora, sign in, highlight a word while reading, save it in seconds, and later find, manage, and review that word in the web app. The web app also works as a standalone product — users can create and study cards directly without the extension.
 
 ---
 
@@ -159,8 +165,7 @@ The first version should avoid expanding into broader study-tool complexity too 
 - mobile apps
 - collaborative decks
 - social features
-- advanced spaced repetition algorithms
-- gamification
+- heavy gamification (points, leaderboards, badges, rewards)
 - rich analytics dashboards
 - complex onboarding flows
 - bulk import/export tools
@@ -208,7 +213,7 @@ Memora should preserve the sense that vocabulary comes from actual reading, not 
 
 ## It should not feel:
 - playful
-- gamified
+- heavily gamified
 - noisy
 - overly colorful
 - academic in a rigid or institutional way
@@ -253,7 +258,6 @@ This separation helps the product stay simple and avoids overloading the browser
 ## Future Opportunities
 
 ## If the MVP proves useful, future areas to explore may include:
-- smarter review scheduling
 - stronger context capture
 - better deck organization tools
 - improved definition sources
